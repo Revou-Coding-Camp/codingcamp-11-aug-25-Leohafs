@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="font-mono p-0 m-0 grid">
+    <!-- Header -->
+    <section>
+      <header
+        class="bg-gradient-to-r from-blue-600 to-fuchsia-600 p-4 flex justify-between items-center shadow-lg"
+      >
+        <img src="IMG/logo.png" class="h-[50px] w-[50px] drop-shadow-md" />
+        <ul class="flex gap-6 text-white font-semibold">
+          <li>
+            <a href="#beranda" class="hover:text-yellow-300 transition">Home</a>
+          </li>
+          <li>
+            <a href="#our" class="hover:text-yellow-300 transition"
+              >Our Profile</a
+            >
+          </li>
+          <li>
+            <a href="#portofolio" class="hover:text-yellow-300 transition"
+              >Portofolio</a
+            >
+          </li>
+          <li>
+            <a href="#message" class="hover:text-yellow-300 transition"
+              >Message Us</a
+            >
+          </li>
+        </ul>
+      </header>
+    </section>
+
+    <section id="beranda" class="h-[500px] px-[10px] py-[50px] bg-[url('IMG/img.jpeg')] bg-cover text-white" >
+      <h1 class="text-4xl font-bold">
+        Hi <span id="user-name-output">Guest</span>, Welcome to Hafs Foundation
+      </h1>
+      <p class="text-lg font-bold">
+        Bersama kami, wujudkan perubahan positif melalui pendidikan, pelatihan,
+        dan kepedulian sosial.
+      </p>
+    </section>
+
+    <!-- our profile -->
+    <section id="our" class="text-center [700px] p-[10px] bg-red-100 bg-blue-100">
+      <h1 class="text-4xl font-bold">our Headquarter</h1>
+      <div class="flex justify-around gap-[50px] h-[200px] m-[50px]">
+        <div class="grid justify-center">
+          <img
+            src="IMG/img-jakarta.jpeg"
+            class="rounded-full h-[150px] w-[150px]"
+          />
+          <p class="my-[10px] text-xl">Jakarta</p>
+        </div>
+        <div class="grid justify-center">
+          <img
+            src="IMG/img-jogja.jpeg"
+            class="rounded-full h-[150px] w-[150px]"
+          />
+          <p class="my-[10px] text-xl">Jogja</p>
+        </div>
+        <div class="grid justify-center">
+          <img
+            src="IMG/img-surabaya.jpeg"
+            class="rounded-full h-[150px] w-[150px]"
+          />
+          <p class="my-[10px] text-xl">Surabaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hafs Foundation -->
+    <section id="portofolio"
+      class="max-w-[700px] mx-auto p-6 my-12 bg-white rounded shadow-md text-left text-gray-800"
+    >
+      <h2 class="text-3xl font-semibold mb-4">Hafs Foundation</h2>
+      <p class="mb-4">
+        Hafs Foundation adalah sebuah organisasi nirlaba yang berkomitmen untuk
+        memberdayakan masyarakat melalui pendidikan, pelatihan, dan berbagai
+        program sosial. Kami percaya bahwa dengan memberikan akses pendidikan
+        dan keterampilan, setiap individu memiliki kesempatan untuk meraih masa
+        depan yang lebih baik.
+      </p>
+      <h3 class="text-2xl font-semibold mb-2">Misi Kami</h3>
+      <ul class="list-disc list-inside mb-4">
+        <li>Meningkatkan kualitas pendidikan di komunitas kurang mampu.</li>
+        <li>
+          Menyelenggarakan pelatihan keterampilan untuk membuka peluang kerja.
+        </li>
+        <li>
+          Membantu pengembangan ekonomi lokal melalui program-program sosial.
+        </li>
+        <li>
+          Mengedukasi masyarakat tentang pentingnya kesehatan dan lingkungan.
+        </li>
+      </ul>
+      <h3 class="text-2xl font-semibold mb-2">Program Unggulan</h3>
+      <ul class="list-disc list-inside mb-4">
+        <li>
+          <strong>Beasiswa Pendidikan:</strong> Mendukung siswa berprestasi dari
+          keluarga kurang mampu untuk melanjutkan pendidikan.
+        </li>
+        <li>
+          <strong>Pelatihan Keterampilan:</strong> Workshop dan kursus untuk
+          meningkatkan kemampuan kerja masyarakat.
+        </li>
+        <li>
+          <strong>Bantuan Sosial:</strong> Distribusi sembako dan bantuan
+          kesehatan untuk masyarakat terdampak.
+        </li>
+        <li>
+          <strong>Kampanye Lingkungan:</strong> Menggalakkan kesadaran dan aksi
+          peduli lingkungan hidup.
+        </li>
+      </ul>
+      <p>
+        Kami mengajak semua pihak yang peduli dan ingin berkontribusi untuk ikut
+        bergabung bersama Hafs Foundation. Baik melalui donasi, relawan, maupun
+        kemitraan program, setiap bantuan sangat berarti bagi perubahan positif
+        di masyarakat.
+      </p>
+    </section>
+
+    <section id="message" class="h-auto p-4 bg-gray-50">
+      <header>
+        <h1 class="text-2xl font-bold mb-6">Message Us</h1>
+      </header>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Form -->
+        <form id="message-form" class="grid gap-4">
+          <div class="flex flex-col">
+            <label for="user-name">Your Name:</label>
+            <input id="user-name" type="text" class="border p-2" />
+          </div>
+
+          <div class="flex flex-col">
+            <label for="birthdate">Tanggal Lahir:</label>
+            <input id="birthdate" type="date" class="border p-2" />
+          </div>
+
+          <div class="flex flex-col">
+            <label>Jenis Kelamin:</label>
+            <div class="flex gap-4">
+              <label class="flex items-center gap-2">
+                <input
+                  type="radio"
+                  name="gender"
+                  value="Laki-laki"
+                  class="accent-blue-500"
+                />
+                Laki-laki
+              </label>
+              <label class="flex items-center gap-2">
+                <input
+                  type="radio"
+                  name="gender"
+                  value="Perempuan"
+                  class="accent-pink-500"
+                />
+                Perempuan
+              </label>
+            </div>
+          </div>
+
+          <div class="flex flex-col">
+            <label for="message">Pesan:</label>
+            <input id="message" type="text" class="border p-2" />
+          </div>
+
+          <button
+            type="submit"
+            class="border px-4 py-2 bg-blue-500 text-white rounded w-max"
+          >
+            Kirim
+          </button>
+        </form>
+
+        <!-- Output -->
+        <div id="output" class="p-4 border rounded bg-gray-100 hidden h-fit">
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <section class="items-center text-center h-[40px] bg-blue-800 text-white">
+      <footer>
+        <h1>HAFS FOUNDATION</h1>
+      </footer>
+    </section>
+
+    <!-- Java Script -->
+    <script src="JS/script.js"></script>
+  </body>
+</html>
